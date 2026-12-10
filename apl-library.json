@@ -3,7 +3,7 @@
  "package": "warcio",
  "version": "1.0.0",
  "title": "مكتبة warcio للغة APL",
- "description": "مكتبة warcio للغة APL. كلمات عربية للغة APL تلف حزمة warcio.",
+ "description": "قراءة وكتابة أرشيفات الويب WARC بأسماء عربية: التدفّق والسجلات.",
  "entry": "warcio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
